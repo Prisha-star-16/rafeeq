@@ -1,0 +1,59 @@
+{
+  "_note": "Demo dataset. Coordinates are approximate and every access note must be checked on site or with the venue before real use.",
+  "places": [
+    {
+      "id": "rashid-hospital",
+      "name": "Rashid Hospital",
+      "aliases": ["rashid", "مستشفى راشد", "راشد"],
+      "city": "Dubai",
+      "lat": 25.2372, "lng": 55.3190,
+      "type": "hospital",
+      "access_notes": "VERIFY: drop-off point closest to outpatient clinics; wheelchairs available at main entrance; ramp location."
+    },
+    {
+      "id": "dubai-hospital",
+      "name": "Dubai Hospital",
+      "aliases": ["dubai hospital", "مستشفى دبي"],
+      "city": "Dubai",
+      "lat": 25.2840, "lng": 55.3220,
+      "type": "hospital",
+      "access_notes": "VERIFY: accessible entrance and wheelchair lending desk."
+    },
+    {
+      "id": "university-hospital-sharjah",
+      "name": "University Hospital Sharjah",
+      "aliases": ["uhs", "university hospital", "المستشفى الجامعي", "مستشفى الجامعة"],
+      "city": "Sharjah",
+      "lat": 25.3095, "lng": 55.4640,
+      "type": "hospital",
+      "access_notes": "VERIFY with hospital staff: best drop-off gate for outpatient clinics, ramp and lift locations."
+    },
+    {
+      "id": "burjuman-metro",
+      "name": "BurJuman Metro Station",
+      "aliases": ["burjuman", "برجمان"],
+      "city": "Dubai",
+      "lat": 25.2548, "lng": 55.3043,
+      "type": "metro",
+      "access_notes": "VERIFY: lift status and step-free route between Red and Green lines."
+    },
+    {
+      "id": "mall-of-the-emirates",
+      "name": "Mall of the Emirates",
+      "aliases": ["moe", "mall of emirates", "مول الإمارات"],
+      "city": "Dubai",
+      "lat": 25.1181, "lng": 55.2006,
+      "type": "mall",
+      "access_notes": "VERIFY: accessible parking and taxi drop-off closest to lifts."
+    },
+    {
+      "id": "sahara-centre",
+      "name": "Sahara Centre",
+      "aliases": ["sahara", "صحارى"],
+      "city": "Sharjah",
+      "lat": 25.2975, "lng": 55.3725,
+      "type": "mall",
+      "access_notes": "VERIFY: taxi drop-off and accessible entrance."
+    }
+  ]
+}

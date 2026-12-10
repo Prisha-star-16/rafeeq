@@ -1,0 +1,6 @@
+.env
+venv/
+__pycache__/
+*.db
+static/audio/*.mp3
+.pytest_cache/
